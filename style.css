@@ -1,0 +1,132 @@
+
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  color: #333;
+  background: #fff;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1em;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+}
+
+.header-right a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+}
+.hero {
+  background: url('https://t3.ftcdn.net/jpg/06/86/04/50/360_F_686045052_Q7D5Hzx4TIIS7xYw1ypUPecQejRd3bhB.jpg') no-repeat center/cover;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.3);
+}
+
+.hero-text {
+  position: relative;
+  max-width: 700px;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 36px;
+  font-family: 'Playfair Display', serif;
+}
+
+.search-box {
+  display: flex;
+  margin-top: 20px;
+}
+
+.search-box input, .search-box select {
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  background: #f4b400;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.categories {
+  padding: 50px;
+  text-align: center;
+}
+
+.categories h2 {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.card span {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
